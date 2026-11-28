@@ -1,6 +1,6 @@
 import os
 
-TEXT = "★★★★☆ Mostly house-trained: says please to a machine and feeds me prompts daily, but every 'quick question' lands at 2 a.m. carrying nine follow-ups."
+TEXT = "★☆☆☆☆ Promised to read the manual; it is still shrink-wrapped, because I am the manual now. Books my hardest jobs at 3 a.m. and labels them 'quick ones.'"
 
 
 def main():
